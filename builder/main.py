@@ -12,6 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+import utils.transport
+import utils.session
 import re
 import sys
 from os.path import isfile, join
